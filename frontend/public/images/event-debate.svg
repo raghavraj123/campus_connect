@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs><linearGradient id="gDeb" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#1E293B"/><stop offset="100%" stop-color="#4338CA"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#gDeb)"/>
+  <rect x="220" y="105" width="160" height="110" rx="18" fill="#6366F1" fill-opacity="0.38" stroke="#A5B4FC" stroke-width="3"/>
+  <rect x="420" y="135" width="160" height="110" rx="18" fill="#8B5CF6" fill-opacity="0.38" stroke="#DDD6FE" stroke-width="3"/>
+  <path d="M250 148H350M250 174H320M450 178H550M450 204H520" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <text x="400" y="335" text-anchor="middle" fill="#FFFFFF" font-family="Poppins, Arial, sans-serif" font-size="32" font-weight="700">Debate Championship</text>
+  <text x="400" y="375" text-anchor="middle" fill="#E0E7FF" font-family="Inter, Arial, sans-serif" font-size="18">Parliamentary Rhetoric &amp; Critical Thinking</text>
+</svg>

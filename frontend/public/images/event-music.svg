@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs><linearGradient id="gMus" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0F172A"/><stop offset="100%" stop-color="#581C87"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#gMus)"/>
+  <rect x="230" y="135" width="24" height="110" rx="12" fill="#A78BFA"/>
+  <rect x="275" y="95" width="24" height="150" rx="12" fill="#8B5CF6"/>
+  <rect x="320" y="120" width="24" height="125" rx="12" fill="#6366F1"/>
+  <rect x="365" y="75" width="24" height="170" rx="12" fill="#C4B5FD"/>
+  <rect x="410" y="110" width="24" height="135" rx="12" fill="#8B5CF6"/>
+  <rect x="455" y="90" width="24" height="155" rx="12" fill="#6366F1"/>
+  <rect x="500" y="130" width="24" height="115" rx="12" fill="#A78BFA"/>
+  <rect x="545" y="150" width="24" height="95" rx="12" fill="#818CF8"/>
+  <text x="400" y="335" text-anchor="middle" fill="#FFFFFF" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="700">Battle of Bands</text>
+  <text x="400" y="375" text-anchor="middle" fill="#DDD6FE" font-family="Inter, Arial, sans-serif" font-size="18">Live Amphitheater Music Face-Off</text>
+</svg>

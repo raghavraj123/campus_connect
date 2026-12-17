@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs><linearGradient id="gCyb" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0F172A"/><stop offset="100%" stop-color="#1E293B"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#gCyb)"/>
+  <path d="M400 75L495 112V178C495 232 454 274 400 292C346 274 305 232 305 178V112L400 75Z" fill="#10B981" fill-opacity="0.18" stroke="#34D399" stroke-width="5"/>
+  <rect x="372" y="162" width="56" height="46" rx="8" fill="#10B981"/>
+  <path d="M382 162V146C382 136 390 128 400 128C410 128 418 136 418 146V162" stroke="#A7F3D0" stroke-width="5"/>
+  <text x="400" y="345" text-anchor="middle" fill="#FFFFFF" font-family="Poppins, Arial, sans-serif" font-size="31" font-weight="700">Cybersecurity Seminar</text>
+  <text x="400" y="382" text-anchor="middle" fill="#A7F3D0" font-family="Inter, Arial, sans-serif" font-size="18">Web Security, Auth &amp; Defensive Practices</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bgFallback" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="55%" stop-color="#1E1B4B" />
+      <stop offset="100%" stop-color="#312E81" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgFallback)" />
+  <circle cx="670" cy="95" r="140" fill="#6366F1" fill-opacity="0.18" />
+  <circle cx="140" cy="380" r="120" fill="#8B5CF6" fill-opacity="0.18" />
+  <rect x="330" y="135" width="140" height="140" rx="28" fill="#6366F1" fill-opacity="0.24" stroke="#818CF8" stroke-width="2" />
+  <path d="M368 188H432M368 212H416M368 236H400" stroke="#E0E7FF" stroke-width="6" stroke-linecap="round" />
+  <text x="400" y="330" text-anchor="middle" fill="#FFFFFF" font-family="Poppins, Arial, sans-serif" font-size="28" font-weight="700">CampusConnect Event</text>
+  <text x="400" y="362" text-anchor="middle" fill="#A5B4FC" font-family="Inter, Arial, sans-serif" font-size="16">Discover • Connect • Participate</text>
+</svg>
+

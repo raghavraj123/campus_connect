@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs><linearGradient id="gStart" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0F172A"/><stop offset="100%" stop-color="#312E81"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#gStart)"/>
+  <path d="M400 75C435 120 445 170 432 225H368C355 170 365 120 400 75Z" fill="#6366F1" stroke="#E0E7FF" stroke-width="3"/>
+  <circle cx="400" cy="148" r="14" fill="#FFFFFF"/>
+  <path d="M368 205L335 240L368 230M432 205L465 240L432 230" fill="#8B5CF6"/>
+  <path d="M385 232L400 272L415 232" fill="#F59E0B"/>
+  <text x="400" y="340" text-anchor="middle" fill="#FFFFFF" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="700">Startup Summit</text>
+  <text x="400" y="378" text-anchor="middle" fill="#C7D2FE" font-family="Inter, Arial, sans-serif" font-size="18">Alumni Founders Forum &amp; Product Talks</text>
+</svg>

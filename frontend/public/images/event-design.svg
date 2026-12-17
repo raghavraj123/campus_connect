@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs><linearGradient id="gDes" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#1E1B4B"/><stop offset="100%" stop-color="#0F172A"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#gDes)"/>
+  <rect x="220" y="88" width="360" height="190" rx="16" fill="#0F172A" stroke="#818CF8" stroke-width="3"/>
+  <rect x="248" y="116" width="140" height="58" rx="10" fill="#6366F1" fill-opacity="0.35"/>
+  <rect x="408" y="116" width="144" height="58" rx="10" fill="#8B5CF6" fill-opacity="0.35"/>
+  <rect x="248" y="192" width="304" height="56" rx="10" fill="#10B981" fill-opacity="0.25"/>
+  <text x="400" y="342" text-anchor="middle" fill="#FFFFFF" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="700">Design Sprint</text>
+  <text x="400" y="380" text-anchor="middle" fill="#C7D2FE" font-family="Inter, Arial, sans-serif" font-size="18">UI/UX Wireframing &amp; Rapid Prototyping</text>
+</svg>

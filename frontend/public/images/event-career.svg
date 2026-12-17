@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs><linearGradient id="gCar" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0F172A"/><stop offset="100%" stop-color="#1E3A8A"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#gCar)"/>
+  <rect x="295" y="120" width="210" height="145" rx="18" fill="#1E293B" stroke="#60A5FA" stroke-width="4"/>
+  <path d="M355 120V96C355 88 361 82 369 82H431C439 82 445 88 445 96V120" stroke="#93C5FD" stroke-width="4"/>
+  <path d="M295 178H505" stroke="#60A5FA" stroke-width="4"/>
+  <rect x="382" y="164" width="36" height="28" rx="6" fill="#6366F1"/>
+  <text x="400" y="335" text-anchor="middle" fill="#FFFFFF" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="700">Career Connect</text>
+  <text x="400" y="375" text-anchor="middle" fill="#BFDBFE" font-family="Inter, Arial, sans-serif" font-size="18">Placement Readiness &amp; Interview Prep</text>
+</svg>

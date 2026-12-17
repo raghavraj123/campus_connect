@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bgCode" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E3A8A" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgCode)" />
+  <circle cx="680" cy="90" r="150" fill="#6366F1" fill-opacity="0.22" />
+  <rect x="160" y="75" width="480" height="230" rx="18" fill="#0B1220" stroke="#4F46E5" stroke-width="2" />
+  <circle cx="190" cy="102" r="6" fill="#EF4444" />
+  <circle cx="212" cy="102" r="6" fill="#F59E0B" />
+  <circle cx="234" cy="102" r="6" fill="#10B981" />
+  <path d="M295 165L255 198L295 231M505 165L545 198L505 231M422 152L378 244" stroke="#818CF8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="400" y="355" text-anchor="middle" fill="#FFFFFF" font-family="Poppins, Arial, sans-serif" font-size="32" font-weight="700">CodeFest</text>
+  <text x="400" y="390" text-anchor="middle" fill="#93C5FD" font-family="Inter, Arial, sans-serif" font-size="18">Competitive Programming &amp; Algorithms</text>
+</svg>
+

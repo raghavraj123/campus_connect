@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs><linearGradient id="gSpt" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#064E3B"/><stop offset="100%" stop-color="#0F172A"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#gSpt)"/>
+  <circle cx="400" cy="175" r="88" stroke="#34D399" stroke-width="5" fill="#10B981" fill-opacity="0.14"/>
+  <circle cx="400" cy="175" r="34" fill="#EF4444" stroke="#FECACA" stroke-width="4"/>
+  <path d="M378 154Q400 175 378 196M422 154Q400 175 422 196" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="5 4"/>
+  <text x="400" y="335" text-anchor="middle" fill="#FFFFFF" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="700">Campus Cricket League</text>
+  <text x="400" y="375" text-anchor="middle" fill="#A7F3D0" font-family="Inter, Arial, sans-serif" font-size="18">Inter-Departmental Turf Championship</text>
+</svg>

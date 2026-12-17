@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs><linearGradient id="gRob" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0F172A"/><stop offset="100%" stop-color="#0F766E"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#gRob)"/>
+  <rect x="315" y="105" width="170" height="135" rx="26" fill="#134E4A" stroke="#2DD4BF" stroke-width="4"/>
+  <line x1="400" y1="70" x2="400" y2="105" stroke="#5EEAD4" stroke-width="5"/>
+  <circle cx="400" cy="65" r="10" fill="#F59E0B"/>
+  <circle cx="362" cy="160" r="16" fill="#5EEAD4"/>
+  <circle cx="438" cy="160" r="16" fill="#5EEAD4"/>
+  <rect x="355" y="198" width="90" height="14" rx="7" fill="#99F6E4"/>
+  <text x="400" y="335" text-anchor="middle" fill="#FFFFFF" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="700">Robotics Workshop</text>
+  <text x="400" y="375" text-anchor="middle" fill="#99F6E4" font-family="Inter, Arial, sans-serif" font-size="18">Embedded Sensors &amp; Autonomous Rovers</text>
+</svg>
